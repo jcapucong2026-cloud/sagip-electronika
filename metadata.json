@@ -1,0 +1,6 @@
+{
+  "name": "SagipElectronika",
+  "description": "Filipino electronic waste information and reporting platform: Lumang Elektroniko, Bagong Pag-asa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,122 @@
+{
+  "users": [
+    {
+      "id": "usr_admin_juan",
+      "googleId": "google_admin_juan_101",
+      "email": "admin@sagipelectronika.ph",
+      "name": "Admin Juan",
+      "picture": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=150",
+      "role": "admin",
+      "roleLabel": "Authorized Administrator",
+      "dateRegistered": "2024-10-01",
+      "status": "Aktibo"
+    },
+    {
+      "id": "usr_maria_santos",
+      "googleId": "google_maria_102",
+      "email": "maria.santos@email.ph",
+      "name": "Maria Santos",
+      "picture": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150",
+      "role": "user",
+      "roleLabel": "Regular User",
+      "dateRegistered": "2024-10-15",
+      "status": "Aktibo"
+    },
+    {
+      "id": "usr_juan_delacruz",
+      "googleId": "google_juan_103",
+      "email": "juan.delacruz@email.ph",
+      "name": "Juan Dela Cruz",
+      "picture": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=150",
+      "role": "user",
+      "roleLabel": "Regular User",
+      "dateRegistered": "2024-10-18",
+      "status": "Aktibo"
+    }
+  ],
+  "reports": [
+    {
+      "id": "SE-2024-101",
+      "userId": "usr_maria_santos",
+      "deviceName": "iPhone 12 Pro",
+      "category": "smartphones",
+      "quantity": 1,
+      "condition": "minor_damage",
+      "location": "Quezon City",
+      "notes": "Basag ang likod na salamin ngunit gumagana pa ang camera at touch screen.",
+      "dateSubmitted": "Ngayon, 10:30 AM",
+      "status": "PENDING",
+      "submitterName": "Maria Santos",
+      "submitterEmail": "maria.santos@email.ph",
+      "estimatedWeightKg": 0.19
+    },
+    {
+      "id": "SE-2024-102",
+      "userId": "usr_juan_delacruz",
+      "deviceName": "MacBook Pro 2015",
+      "category": "laptops",
+      "quantity": 1,
+      "condition": "non_functional",
+      "location": "Manila",
+      "notes": "Kailangan palitan ang battery at keyboard. Na-format na ang SSD.",
+      "dateSubmitted": "Kahapon, 2:45 PM",
+      "status": "PROCESSED",
+      "submitterName": "Juan Dela Cruz",
+      "submitterEmail": "juan.delacruz@email.ph",
+      "estimatedWeightKg": 1.58
+    },
+    {
+      "id": "SE-2024-103",
+      "userId": "usr_maria_santos",
+      "deviceName": "Samsung Smart TV (43\")",
+      "category": "other",
+      "quantity": 1,
+      "condition": "scrap",
+      "location": "Pasig City",
+      "notes": "May guhit ang display panel. Kompleto ang power cord at remote control.",
+      "dateSubmitted": "Nov 5, 2024",
+      "status": "PROCESSED",
+      "submitterName": "Maria Santos",
+      "submitterEmail": "maria.santos@email.ph",
+      "estimatedWeightKg": 8.20
+    },
+    {
+      "id": "SE-2024-104",
+      "userId": "usr_juan_delacruz",
+      "deviceName": "Dell Monitor (24\")",
+      "category": "accessories",
+      "quantity": 1,
+      "condition": "scrap",
+      "location": "Makati City",
+      "notes": "Sunog ang internal power supply board. Basag ang casing.",
+      "dateSubmitted": "Nov 4, 2024",
+      "status": "REJECTED",
+      "submitterName": "Juan Dela Cruz",
+      "submitterEmail": "juan.delacruz@email.ph",
+      "estimatedWeightKg": 3.40
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "ACT-001",
+      "centerName": "UP Diliman Hub",
+      "activity": "Tumanggap ng 15 bagong smartphones para sa recycling.",
+      "timeAgo": "10 minuto ang nakalipas",
+      "statusColor": "emerald"
+    },
+    {
+      "id": "ACT-002",
+      "centerName": "Makati Recovery Center",
+      "activity": "Bagong beripikasyon na ulat ay naisumite.",
+      "timeAgo": "1 oras ang nakalipas",
+      "statusColor": "slate"
+    },
+    {
+      "id": "ACT-003",
+      "centerName": "Pasig Green Hub",
+      "activity": "Na-update ang contact information.",
+      "timeAgo": "3 oras ang nakalipas",
+      "statusColor": "slate"
+    }
+  ]
+}
