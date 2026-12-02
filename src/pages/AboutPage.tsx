@@ -42,7 +42,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
           
           <div className="rounded-2xl overflow-hidden shadow-xl border border-gray-100 aspect-4/3 bg-slate-100 relative group">
             <img
-              src="/src/assets/images/ewaste_facility_workers_1794034473988.jpg"
+              src="/assets/aistudio/ewaste_facility_workers_1794034473988_716a657a.jpg"
               alt="Manggagawa sa e-waste recovery facility"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               referrerPolicy="no-referrer"

@@ -87,7 +87,7 @@ export const InfoPage: React.FC<InfoPageProps> = ({ onNavigate }) => {
 
           <div className="rounded-2xl overflow-hidden shadow-lg border border-gray-100 aspect-4/3 bg-slate-100 relative group">
             <img
-              src="/src/assets/images/electronic_waste_pile_1794034474323.jpg"
+              src="/assets/aistudio/electronic_waste_pile_1794034474323_b8a45ec8.jpg"
               alt="Halimbawa ng mga itinapong electronic devices"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               referrerPolicy="no-referrer"

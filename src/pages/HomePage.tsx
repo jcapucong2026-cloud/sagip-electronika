@@ -143,7 +143,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
           <div className="relative group">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-gray-100 aspect-4/3 bg-slate-100">
               <img
-                src="/src/assets/images/electronic_waste_pile_1794034474323.jpg"
+                src="/assets/aistudio/electronic_waste_pile_1794034474323_b8a45ec8.jpg"
                 alt="Wastong pag-recycle ng electronic waste"
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 referrerPolicy="no-referrer"
